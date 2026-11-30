@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-11-29T21:04:09+00:00",
-  "catalogUpdatedAt": "2026-11-25T09:30:11+00:00",
+  "checkedAt": "2026-11-30T03:20:35+00:00",
+  "catalogUpdatedAt": "2026-11-30T03:20:35+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1087,
-  "amvTitleMatches": 725,
-  "channelAMVsVerified": 725,
-  "channelAMVsOutsidePlaylists": 323,
-  "channelAMVsPresentInUploadsFeed": 725,
+  "catalogVideos": 1088,
+  "amvTitleMatches": 726,
+  "channelAMVsVerified": 726,
+  "channelAMVsOutsidePlaylists": 324,
+  "channelAMVsPresentInUploadsFeed": 726,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "x-xD-beDbkU",
-    "title": "ROYALTY | A Honkai: Star Rail AMV/GMV",
-    "publishedAt": "2026-11-25T05:07:24Z"
+    "id": "oD8zLaL3T5U",
+    "title": "NO RADAR | A Honkai: Star Rail AMV/GMV",
+    "publishedAt": "2026-11-30T01:13:24Z"
   }
 }
