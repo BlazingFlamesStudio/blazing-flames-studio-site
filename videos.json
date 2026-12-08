@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:49:55+00:00",
+  "updatedAt": "2026-12-08T09:29:09+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -1020,6 +1020,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "Gcq-AZTgB4Y",
+      "title": "GET LUCKY | A Honkai: Star Rail AMV/GMV",
+      "game": "Honkai: Star Rail",
+      "category": "hsr",
+      "year": "2026",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-08T03:58:26Z"
+    },
     {
       "id": "oD8zLaL3T5U",
       "title": "NO RADAR | A Honkai: Star Rail AMV/GMV",
