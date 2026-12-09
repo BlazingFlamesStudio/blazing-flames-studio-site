@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-09T15:57:02+00:00",
+  "checkedAt": "2026-12-09T21:23:46+00:00",
   "catalogUpdatedAt": "2026-12-08T09:29:09+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
@@ -9,8 +9,8 @@
   "amvTitleMatches": 727,
   "channelAMVsVerified": 727,
   "channelAMVsOutsidePlaylists": 325,
-  "channelAMVsPresentInUploadsFeed": 727,
-  "historicAMVsRevalidated": 0,
+  "channelAMVsPresentInUploadsFeed": 720,
+  "historicAMVsRevalidated": 4,
   "latestChannelAMV": {
     "id": "Gcq-AZTgB4Y",
     "title": "GET LUCKY | A Honkai: Star Rail AMV/GMV",
