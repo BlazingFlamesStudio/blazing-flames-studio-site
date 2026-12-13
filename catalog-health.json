@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-13T03:58:10+00:00",
-  "catalogUpdatedAt": "2026-12-08T09:29:09+00:00",
+  "checkedAt": "2026-12-13T09:56:12+00:00",
+  "catalogUpdatedAt": "2026-12-13T09:56:12+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1089,
-  "amvTitleMatches": 727,
-  "channelAMVsVerified": 727,
-  "channelAMVsOutsidePlaylists": 325,
-  "channelAMVsPresentInUploadsFeed": 727,
+  "catalogVideos": 1090,
+  "amvTitleMatches": 728,
+  "channelAMVsVerified": 728,
+  "channelAMVsOutsidePlaylists": 326,
+  "channelAMVsPresentInUploadsFeed": 728,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "Gcq-AZTgB4Y",
-    "title": "GET LUCKY | A Honkai: Star Rail AMV/GMV",
-    "publishedAt": "2026-12-08T03:58:26Z"
+    "id": "RAryvcNMRVc",
+    "title": "MONTAGEM AHORA | A Honkai: Star Rail AMV/GMV",
+    "publishedAt": "2026-12-13T04:41:18Z"
   }
 }
