@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-14T03:56:12+00:00",
-  "catalogUpdatedAt": "2026-12-13T09:56:12+00:00",
+  "checkedAt": "2026-12-14T10:31:18+00:00",
+  "catalogUpdatedAt": "2026-12-14T10:31:18+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1090,
-  "amvTitleMatches": 728,
-  "channelAMVsVerified": 728,
-  "channelAMVsOutsidePlaylists": 326,
-  "channelAMVsPresentInUploadsFeed": 728,
+  "catalogVideos": 1091,
+  "amvTitleMatches": 729,
+  "channelAMVsVerified": 729,
+  "channelAMVsOutsidePlaylists": 327,
+  "channelAMVsPresentInUploadsFeed": 729,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "RAryvcNMRVc",
-    "title": "MONTAGEM AHORA | A Honkai: Star Rail AMV/GMV",
-    "publishedAt": "2026-12-13T04:41:18Z"
+    "id": "0tJnDtska58",
+    "title": "ALIBI | A Honkai: Star Rail AMV/GMV",
+    "publishedAt": "2026-12-14T05:01:01Z"
   }
 }

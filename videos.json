@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:56:12+00:00",
+  "updatedAt": "2026-12-14T10:31:18+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -1020,6 +1020,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "0tJnDtska58",
+      "title": "ALIBI | A Honkai: Star Rail AMV/GMV",
+      "game": "Honkai: Star Rail",
+      "category": "hsr",
+      "year": "2026",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-14T05:01:01Z"
+    },
     {
       "id": "RAryvcNMRVc",
       "title": "MONTAGEM AHORA | A Honkai: Star Rail AMV/GMV",
