@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-18T14:58:14+00:00",
+  "checkedAt": "2026-12-18T20:51:02+00:00",
   "catalogUpdatedAt": "2026-12-15T03:54:21+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
@@ -9,8 +9,8 @@
   "amvTitleMatches": 729,
   "channelAMVsVerified": 729,
   "channelAMVsOutsidePlaylists": 327,
-  "channelAMVsPresentInUploadsFeed": 721,
-  "historicAMVsRevalidated": 3,
+  "channelAMVsPresentInUploadsFeed": 729,
+  "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
     "id": "0tJnDtska58",
     "title": "ALIBI | A Honkai: Star Rail AMV/GMV",
