@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:54:21+00:00",
+  "updatedAt": "2026-12-19T08:53:22+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -1020,6 +1020,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "dLhKbW-r23Q",
+      "title": "MIDDLE OF THE NIGHT | A Honkai: Star Rail AMV/GMV",
+      "game": "Honkai: Star Rail",
+      "category": "hsr",
+      "year": "2026",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-19T04:07:41Z"
+    },
     {
       "id": "0tJnDtska58",
       "title": "ALIBI | A Honkai: Star Rail AMV/GMV",

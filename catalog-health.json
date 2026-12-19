@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-19T02:55:53+00:00",
-  "catalogUpdatedAt": "2026-12-15T03:54:21+00:00",
+  "checkedAt": "2026-12-19T08:53:22+00:00",
+  "catalogUpdatedAt": "2026-12-19T08:53:22+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1091,
-  "amvTitleMatches": 729,
-  "channelAMVsVerified": 729,
-  "channelAMVsOutsidePlaylists": 327,
-  "channelAMVsPresentInUploadsFeed": 729,
+  "catalogVideos": 1092,
+  "amvTitleMatches": 730,
+  "channelAMVsVerified": 730,
+  "channelAMVsOutsidePlaylists": 328,
+  "channelAMVsPresentInUploadsFeed": 730,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "0tJnDtska58",
-    "title": "ALIBI | A Honkai: Star Rail AMV/GMV",
-    "publishedAt": "2026-12-14T05:01:01Z"
+    "id": "dLhKbW-r23Q",
+    "title": "MIDDLE OF THE NIGHT | A Honkai: Star Rail AMV/GMV",
+    "publishedAt": "2026-12-19T04:07:41Z"
   }
 }
