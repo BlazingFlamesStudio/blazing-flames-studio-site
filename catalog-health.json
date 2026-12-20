@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-19T20:48:49+00:00",
-  "catalogUpdatedAt": "2026-12-19T08:53:22+00:00",
+  "checkedAt": "2026-12-20T02:55:05+00:00",
+  "catalogUpdatedAt": "2026-12-20T02:55:05+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1092,
-  "amvTitleMatches": 730,
-  "channelAMVsVerified": 730,
-  "channelAMVsOutsidePlaylists": 328,
-  "channelAMVsPresentInUploadsFeed": 730,
+  "catalogVideos": 1093,
+  "amvTitleMatches": 731,
+  "channelAMVsVerified": 731,
+  "channelAMVsOutsidePlaylists": 329,
+  "channelAMVsPresentInUploadsFeed": 731,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "dLhKbW-r23Q",
-    "title": "MIDDLE OF THE NIGHT | A Honkai: Star Rail AMV/GMV",
-    "publishedAt": "2026-12-19T04:07:41Z"
+    "id": "muqDRNeqEEM",
+    "title": "UNETHICAL | A Silver Palace AMV/GMV",
+    "publishedAt": "2026-12-19T21:59:45Z"
   }
 }
