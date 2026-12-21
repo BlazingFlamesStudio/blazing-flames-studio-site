@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-21T03:04:24+00:00",
-  "catalogUpdatedAt": "2026-12-20T02:55:05+00:00",
+  "checkedAt": "2026-12-21T09:17:23+00:00",
+  "catalogUpdatedAt": "2026-12-21T09:17:23+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1093,
-  "amvTitleMatches": 731,
-  "channelAMVsVerified": 731,
-  "channelAMVsOutsidePlaylists": 329,
-  "channelAMVsPresentInUploadsFeed": 731,
+  "catalogVideos": 1094,
+  "amvTitleMatches": 732,
+  "channelAMVsVerified": 732,
+  "channelAMVsOutsidePlaylists": 330,
+  "channelAMVsPresentInUploadsFeed": 732,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "muqDRNeqEEM",
-    "title": "UNETHICAL | A Silver Palace AMV/GMV",
-    "publishedAt": "2026-12-19T21:59:45Z"
+    "id": "2YzckMPchBQ",
+    "title": "WHAT WAS I MADE FOR | A Cinderella AMV/GMV",
+    "publishedAt": "2026-12-21T03:05:59Z"
   }
 }
