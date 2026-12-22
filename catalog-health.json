@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-22T03:03:31+00:00",
-  "catalogUpdatedAt": "2026-12-21T09:17:23+00:00",
+  "checkedAt": "2026-12-22T09:02:10+00:00",
+  "catalogUpdatedAt": "2026-12-22T09:02:10+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1094,
-  "amvTitleMatches": 732,
-  "channelAMVsVerified": 732,
-  "channelAMVsOutsidePlaylists": 330,
-  "channelAMVsPresentInUploadsFeed": 729,
-  "historicAMVsRevalidated": 3,
+  "catalogVideos": 1095,
+  "amvTitleMatches": 733,
+  "channelAMVsVerified": 733,
+  "channelAMVsOutsidePlaylists": 331,
+  "channelAMVsPresentInUploadsFeed": 733,
+  "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "2YzckMPchBQ",
-    "title": "WHAT WAS I MADE FOR | A Cinderella AMV/GMV",
-    "publishedAt": "2026-12-21T03:05:59Z"
+    "id": "7F6GTHu8UJQ",
+    "title": "DANDELIONS | A Silver Palace AMV/GMV",
+    "publishedAt": "2026-12-22T05:19:02Z"
   }
 }
