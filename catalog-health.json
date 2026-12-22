@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-21T20:56:21+00:00",
+  "checkedAt": "2026-12-22T03:03:31+00:00",
   "catalogUpdatedAt": "2026-12-21T09:17:23+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
@@ -9,8 +9,8 @@
   "amvTitleMatches": 732,
   "channelAMVsVerified": 732,
   "channelAMVsOutsidePlaylists": 330,
-  "channelAMVsPresentInUploadsFeed": 732,
-  "historicAMVsRevalidated": 0,
+  "channelAMVsPresentInUploadsFeed": 729,
+  "historicAMVsRevalidated": 3,
   "latestChannelAMV": {
     "id": "2YzckMPchBQ",
     "title": "WHAT WAS I MADE FOR | A Cinderella AMV/GMV",
