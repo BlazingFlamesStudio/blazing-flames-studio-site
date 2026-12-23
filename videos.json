@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:02:10+00:00",
+  "updatedAt": "2026-12-23T09:02:17+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -483,9 +483,9 @@
         "4kO84ShS6sg",
         "qrr2mqC9Gb8",
         "NfNTqSewnEI",
+        "WZyGR4sqhPs",
         "HCEyz1ZpIeE",
         "uvcMz656mvo",
-        "WZyGR4sqhPs",
         "-WGsv2DSopY",
         "2-OlRLw-L-g",
         "3Uru7ksWKIo",
@@ -1020,6 +1020,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "BbYKw_PMV6U",
+      "title": "FADED | A Silver Palace AMV/GMV",
+      "game": "Other Worlds",
+      "category": "other",
+      "year": "2026",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-23T04:34:04Z"
+    },
     {
       "id": "7F6GTHu8UJQ",
       "title": "DANDELIONS | A Silver Palace AMV/GMV",
