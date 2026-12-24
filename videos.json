@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:02:17+00:00",
+  "updatedAt": "2026-12-24T08:55:24+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -1020,6 +1020,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "JOOrXDoVUuU",
+      "title": "JUST A DREAM | A Silver Palace AMV/GMV",
+      "game": "Other Worlds",
+      "category": "other",
+      "year": "2026",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-24T03:55:54Z"
+    },
     {
       "id": "BbYKw_PMV6U",
       "title": "FADED | A Silver Palace AMV/GMV",

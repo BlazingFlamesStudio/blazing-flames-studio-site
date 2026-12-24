@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-24T00:25:57+00:00",
-  "catalogUpdatedAt": "2026-12-23T09:02:17+00:00",
+  "checkedAt": "2026-12-24T08:55:24+00:00",
+  "catalogUpdatedAt": "2026-12-24T08:55:24+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1096,
-  "amvTitleMatches": 734,
-  "channelAMVsVerified": 734,
-  "channelAMVsOutsidePlaylists": 332,
-  "channelAMVsPresentInUploadsFeed": 734,
+  "catalogVideos": 1097,
+  "amvTitleMatches": 735,
+  "channelAMVsVerified": 735,
+  "channelAMVsOutsidePlaylists": 333,
+  "channelAMVsPresentInUploadsFeed": 735,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "BbYKw_PMV6U",
-    "title": "FADED | A Silver Palace AMV/GMV",
-    "publishedAt": "2026-12-23T04:34:04Z"
+    "id": "JOOrXDoVUuU",
+    "title": "JUST A DREAM | A Silver Palace AMV/GMV",
+    "publishedAt": "2026-12-24T03:55:54Z"
   }
 }
