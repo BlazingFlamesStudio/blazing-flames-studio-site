@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:04:44+00:00",
+  "updatedAt": "2026-12-26T08:42:59+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -1020,6 +1020,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "B3yRTYFzygU",
+      "title": "SNOWMAN | A Silver Palace AMV/GMV",
+      "game": "Other Worlds",
+      "category": "other",
+      "year": "2026",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-26T05:23:12Z"
+    },
     {
       "id": "J7Cyzv6ou78",
       "title": "UNCONDITIONALLY | A Silver Palace AMV/GMV",
