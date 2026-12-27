@@ -193,6 +193,7 @@ a:focus-visible,button:focus-visible{outline-color:#e6faff;}
 .portal-emblem{--portal-color:#e5f5ff;--portal-accent:#a5c8e8;background:radial-gradient(ellipse at 88% 10%,rgba(189,225,250,.19),transparent 52%),linear-gradient(135deg,#2a4d69,#102e50);}
 .portal-partners{--portal-color:#c4efff;--portal-accent:#90d0fa;background:radial-gradient(ellipse at 88% 10%,rgba(126,218,251,.19),transparent 52%),linear-gradient(135deg,#174c71,#0b3156);}
 .portal-vox{--portal-color:#cadfff;--portal-accent:#a5bfe6;background:radial-gradient(ellipse at 88% 10%,rgba(165,188,251,.18),transparent 52%),linear-gradient(135deg,#294977,#13294e);}
+.portal-silver{--portal-color:#f0eaff;--portal-accent:#cdb7ff;background:radial-gradient(ellipse at 86% 12%,rgba(207,190,249,.25),transparent 55%),linear-gradient(138deg,#3a355f,#181d3e);}
 /* Keep the existing AMV WARS banner geometry */
 .wars-banner{
   background:radial-gradient(circle at 78% 50%,rgba(133,207,250,.22),transparent 44%),
