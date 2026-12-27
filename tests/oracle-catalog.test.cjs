@@ -1,10 +1,13 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const core = require('../oracle-catalog.js');
+const fs = require('node:fs');
+const path = require('node:path');
 const groups={
  genshin:{people:[['Columbina'],['Furina'],['Dehya']]},
  hsr:{people:[['Phainon'],['Kafka'],['Blade'],['Robin']]},
  wuwa:{people:[['Shorekeeper'],['Phrolova']]},
+ silver:{people:[['Cinderella']]},
  emblem:{people:[['Byleth']]},
  endfield:{people:[['Laevatain']]},
  zzz:{people:[['Miyabi']]},
@@ -73,4 +76,35 @@ test('explicit franchise crossovers can appear in both universes',()=>{
   make('AAAAAAAAAAA','Genshin Impact x Honkai Star Rail | AMV/GMV','genshin','Genshin Impact')
  ],groups,new Set());
  assert.deepEqual(list[0].oracleWorlds,['genshin','hsr']);
+});
+
+test('Silver Palace and Cinderella are indexed in their own universe',()=>{
+ const list=core.buildIndex([
+  make('AAAAAAAAAAA','SNOWMAN | A Silver Palace AMV/GMV'),
+  make('BBBBBBBBBBB','WHAT WAS I MADE FOR | A Cinderella AMV/GMV'),
+  make('CCCCCCCCCCC','FADED | A Silver Palace AMV/GMV','silver','Silver Palace'),
+  make('DDDDDDDDDDD','SILVER WOLF | A Honkai Star Rail AMV','hsr','Honkai: Star Rail')
+ ],groups,new Set());
+ assert.deepEqual(list.map(v=>v.oracleWorlds),[['silver'],['silver'],['silver'],['hsr']]);
+ assert.equal(core.countByWorld(list).silver,3);
+ assert.equal(core.countByWorld(list).other,0);
+});
+test('Silver Palace homepage, Finder and games expose real catalog matches',()=>{
+ const root=path.resolve(__dirname,'..');
+ const read=name=>fs.readFileSync(path.join(root,name),'utf8');
+ const catalog=JSON.parse(read('videos.json'));
+ const marked=catalog.videos.filter(v=>v.channelOwned!==false &&
+    /\b(?:silver[\s-]*palace|cinderella)\b/i.test(v.title||'') &&
+    /(?:\bAMV\b|AMV\/GMV|AMVGMV)/i.test(v.title||''));
+ assert.ok(marked.length>=7,'Seven verified channel AMVs should be discoverable');
+ for(const v of marked){
+  assert.equal(v.category,'silver',v.title);
+  assert.equal(v.game,'Silver Palace',v.title);
+ }
+ assert.match(read('index.html'),/data-filter="silver"/);
+ assert.match(read('index.html'),/data-portal-collection="silver"/);
+ assert.match(read('finder.html'),/value="silver"/);
+ assert.match(read('amv-game.html'),/data-world="silver"/);
+ assert.match(read('amv-game.html'),/value="silver"/);
+ assert.match(read('script.js'),/key:'silver',category:'silver'/);
 });
