@@ -62,6 +62,7 @@
       ['Endministrator'],['Perlica'],['Laevatain'],['Chen Qianyu'],
       ['Wulfgard'],['Ardelia'],['Yvonne'],['Gilberta'],['Lifeng']
     ]},
+    silver:{name:'Silver Palace',people:[['Cinderella']]},
     zzz:{name:'Zenless Zone Zero',people:[
       ['Ellen Joe'],['Miyabi','Hoshimi Miyabi'],['Lycaon','Von Lycaon'],
       ['Nicole','Nicole Demara'],['Anby','Anby Demara'],['Billy Kid'],
@@ -219,7 +220,7 @@
       star.className='oracle-character-mark';
       star.setAttribute('aria-hidden','true');
       star.textContent=c.world==='genshin'?'✧':c.world==='hsr'?'✦':c.world==='wuwa'?'〰':
-        c.world==='emblem'?'♜':c.world==='endfield'?'◇':'✳';
+        c.world==='silver'?'♢':c.world==='emblem'?'♜':c.world==='endfield'?'◇':'✳';
       const copy=document.createElement('span');
       copy.className='oracle-character-copy';
       const strong=document.createElement('strong');
