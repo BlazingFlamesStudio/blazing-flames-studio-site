@@ -10,21 +10,31 @@
   // Exactly the same explicit AMV title rule used by the Finder and channel sync.
   const isAMV = v => /(?:\bAMV\b|AMV\/GMV|AMVGMV)/i.test(String(v?.title || ''));
 
+  // Silver Palace and Cinderella title markers form one studio universe.
+  const isSilverVideo = v => /\b(?:silver[\s-]*palace|cinderella)\b/i.test(String(v?.title||''));
+
   function normalize(items) {
     const seen = new Set();
     return (Array.isArray(items) ? items : []).filter(v => {
       if (!v || !idPattern.test(v.id) || seen.has(v.id)) return false;
       seen.add(v.id); return true;
-    }).map(v => ({
-      ...v, title: String(v.title || 'Untitled AMV'), year: String(v.year || ''),
-      game: String(v.game || 'Other Worlds'), tag: String(v.tag || 'AMV / GMV'),
-      category: ['genshin','hsr','wuwa','other'].includes(v.category) ? v.category : 'other',
-      publishedAt: String(v.publishedAt || '')
-    }));
+    }).map(v => {
+      const silver = isAMV(v) && isSilverVideo(v);
+      return {
+        ...v, title: String(v.title || 'Untitled AMV'), year: String(v.year || ''),
+        game: silver ? 'Silver Palace' : String(v.game || 'Other Worlds'),
+        tag: String(v.tag || 'AMV / GMV'),
+        category: silver ? 'silver' : ['genshin','hsr','wuwa','silver','other'].includes(v.category) ? v.category : 'other',
+        publishedAt: String(v.publishedAt || '')
+      };
+    });
   }
   // Include only titles explicitly identifying Wuthering Waves or WuWa.
   function isWuwaVideo(v) {
     return /\b(?:wuthering[\s-]*waves|wuwa)\b/i.test(String(v?.title || '')+' '+String(v?.game || ''));
+  }
+  function isSilverPlaylist(playlist) {
+    return playlist?.category==='silver' || isSilverVideo({title:playlist?.title});
   }
   function isWuwaPlaylist(playlist) {
     return playlist?.category === 'wuwa' || /\b(?:wuthering[\s-]*waves|wuwa)\b/i.test(String(playlist?.title || ''));
@@ -117,6 +127,11 @@
       const count=card.querySelector('[data-portal-count]');
       if (count) count.textContent=wuwaCount ? wuwaCount.toLocaleString()+' EDIT'+(wuwaCount===1?'':'S')+' · ENTER ↗' : 'MORE EDITS COMING SOON';
     });
+    const silverCount=(Array.isArray(items)?items:[]).filter(v=>isAMV(v)&& (v.category==='silver'||isSilverVideo(v))).length;
+    document.querySelectorAll('[data-portal-collection="silver"]').forEach(card=>{
+      const count=card.querySelector('[data-portal-count]');
+      if(count)count.textContent=silverCount?silverCount.toLocaleString()+' EDIT'+(silverCount===1?'':'S')+' · ENTER ↗':'MORE EDITS COMING SOON';
+    });
   }
 
   function render(items, playlistData = []) {
@@ -138,12 +153,12 @@
       }
       for (const p of playlistData) {
         if (!p || !playlistIdPattern.test(p.id) || !Array.isArray(p.videoIds)) continue;
-        if (isWuwaPlaylist(p)) continue; // Consolidated under one WuWa universe shelf.
+        if (isWuwaPlaylist(p) || isSilverPlaylist(p)) continue; // Dedicated universe shelves avoid duplicate playlist sections.
         const entries = p.videoIds.map(id => byId.get(id)).filter(Boolean);
         if (!entries.length) continue;
         sections.push({
           key:p.id,
-          category:['genshin','hsr','wuwa','other'].includes(p.category)?p.category:'other',
+          category:['genshin','hsr','wuwa','silver','other'].includes(p.category)?p.category:'other',
           overline:'YOUTUBE PLAYLIST',
           title:String(p.title || 'AMV Playlist'),
           sub:entries.length.toLocaleString()+' videos in playlist order',
@@ -161,6 +176,14 @@
             : 'WuWa edits identified by video title · awaiting the dedicated playlist sync',
           entries:wuwaEdits,
           linkPlaylistId:wuwaLists.find(p=>playlistIdPattern.test(p.id))?.id || ''
+        });
+      }
+      const silverEdits=newestAMVs.filter(v=>v.category==='silver');
+      if(silverEdits.length) {
+        sections.push({
+          key:'silver',category:'silver',overline:'THE SILVER COURT',title:'Silver Palace',
+          sub:silverEdits.length.toLocaleString()+' Silver Palace & Cinderella AMVs from the studio',
+          entries:silverEdits
         });
       }
       // The main Latest AMVs shelf must not mix in unrelated reactions/VODs.
@@ -190,6 +213,7 @@
         {key:'genshin',category:'genshin',overline:'TEYVAT',title:'Genshin Impact',sub:'Legendary adventures from Teyvat.',entries:newest.filter(v=>v.category==='genshin')},
         {key:'hsr',category:'hsr',overline:'ASTRAL EXPRESS',title:'Honkai: Star Rail',sub:'Edits across the stars.',entries:newest.filter(v=>v.category==='hsr')},
         {key:'wuwa',category:'wuwa',overline:'THE RESONANCE',title:'Wuthering Waves',sub:'Edits from Solaris-3 and beyond.',entries:wuwaCollection(newest,[])},
+        {key:'silver',category:'silver',overline:'THE SILVER COURT',title:'Silver Palace',sub:'Silver Palace and Cinderella edits.',entries:newest.filter(v=>v.category==='silver' && isAMV(v))},
         {key:'other',category:'other',overline:'THE MULTIVERSE',title:'Other Worlds',sub:'Zenless Zone Zero and beyond.',entries:newest.filter(v=>v.category==='other' && !isWuwaVideo(v))}
       );
     }
@@ -198,6 +222,7 @@
       const {category,overline,title,sub,entries,playlistId,linkPlaylistId} = sectionData;
       const identity = playlistId ? playlistIdentity(sectionData)
         : sectionData.key==='wuwa' ? {theme:'wuwa',symbol:'〰',overline:'THE RESONANCE',phrase:'HEAR THE WAVES'}
+        : sectionData.key==='silver' ? {theme:'silver',symbol:'♢',overline:'THE SILVER COURT',phrase:'A NEW STORY AWAKENS'}
         : {theme:sectionData.key==='featured'?'featured':'recent',symbol:'✦',overline:overline,phrase:sectionData.key==='featured'?'HANDPICKED STORIES':'NEW FROM THE STUDIO'};
       const section = document.createElement('section');
       section.className = 'carousel-block stage-'+identity.theme;
