@@ -6,9 +6,9 @@
   // Accommodate "AMV/GMV", "RailAMV/GMV", and "[[AMVGMV]]", not creator names like IsshinAMV.
   const AMV_TITLE = /(?:\bAMV\b|AMV\/GMV|AMVGMV)/i;
   const SIZE = 24;
-  const WORLDS = ['all','genshin','hsr','wuwa','other'];
+  const WORLDS = ['all','genshin','hsr','wuwa','silver','other'];
   const SORTS = ['newest','oldest','az','za','random'];
-  const worldNames = {genshin:'Genshin Impact',hsr:'Honkai: Star Rail',wuwa:'Wuthering Waves',other:'Other Worlds'};
+  const worldNames = {genshin:'Genshin Impact',hsr:'Honkai: Star Rail',wuwa:'Wuthering Waves',silver:'Silver Palace',other:'Other Worlds'};
   const escape = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const norm = v => String(v ?? '').normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
   const query = $('finder-query'),world = $('finder-world'),year=$('finder-year'),sort=$('finder-sort');
@@ -25,11 +25,14 @@
         // The synced catalog marks verified owners. Exclude third-party videos
         // included in curated playlists, but support older offline snapshots.
         v.channelOwned !== false && !seen.has(v.id) && seen.add(v.id))
-      .map(v=>({
-        id:v.id,title:String(v.title||''),game:String(v.game||'Other Worlds'),
-        category:WORLDS.includes(v.category)?v.category:'other',
-        year:String(v.year||''),publishedAt:String(v.publishedAt||'')
-      }));
+      .map(v=>{
+        const silver=/\b(?:silver[\s-]*palace|cinderella)\b/i.test(String(v.title||''));
+        return {
+          id:v.id,title:String(v.title||''),game:silver?'Silver Palace':String(v.game||'Other Worlds'),
+          category:silver?'silver':WORLDS.includes(v.category)?v.category:'other',
+          year:String(v.year||''),publishedAt:String(v.publishedAt||'')
+        };
+      });
   }
   function readURL() {
     query.value=(initial.get('q')||'').slice(0,140);
