@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-27T01:33:51+00:00",
-  "catalogUpdatedAt": "2026-12-27T01:31:48+00:00",
+  "checkedAt": "2026-12-27T08:54:02+00:00",
+  "catalogUpdatedAt": "2026-12-27T08:54:02+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 7,
-  "catalogVideos": 1099,
-  "amvTitleMatches": 737,
-  "channelAMVsVerified": 737,
-  "channelAMVsOutsidePlaylists": 335,
-  "channelAMVsPresentInUploadsFeed": 737,
+  "catalogVideos": 1100,
+  "amvTitleMatches": 738,
+  "channelAMVsVerified": 738,
+  "channelAMVsOutsidePlaylists": 336,
+  "channelAMVsPresentInUploadsFeed": 738,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "B3yRTYFzygU",
-    "title": "SNOWMAN | A Silver Palace AMV/GMV",
-    "publishedAt": "2026-12-26T05:23:12Z"
+    "id": "6esFhvdfZ3s",
+    "title": "YOU'RE BEAUTIFUL | A Silver Palace AMV/GMV",
+    "publishedAt": "2026-12-27T04:00:56Z"
   }
 }
