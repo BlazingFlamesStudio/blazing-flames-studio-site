@@ -27,11 +27,12 @@ ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 AMV_UPLOAD_TITLE = re.compile(r"(?:\bAMV\b|AMV/GMV|AMVGMV)", re.I)
 PLAYLIST_ID = re.compile(r"^[A-Za-z0-9_-]{10,50}$")
 AMV = re.compile(r"\b(?:AMVs?|GMVs?|MMVs?|MADs?|MVs?|music[ -]?videos?|video edits?|fan edits?)\b", re.I)
-GAME = re.compile(r"\b(?:genshin|teyvat|honkai|star rail|HSR|wuthering waves|wuwa|zenless|ZZZ|endfield)\b", re.I)
+GAME = re.compile(r"\b(?:genshin|teyvat|honkai|star rail|HSR|wuthering waves|wuwa|zenless|ZZZ|endfield|silver\s*palace|cinderella)\b", re.I)
 EXCLUDE = re.compile(r"\b(?:livestreams?|streams?|vods?|gameplay|walkthroughs?|guides?|tutorials?|shorts?|clips?|reactions?|trailers?)\b", re.I)
 GENSHIN = re.compile(r"\b(?:genshin|teyvat)\b", re.I)
 HSR = re.compile(r"\b(?:honkai\s*[:\-]?\s*star\s*rail|star\s*rail|HSR|astral\s*express)\b", re.I)
 WUWA = re.compile(r"\b(?:wuthering\s*waves|wuwa)\b", re.I)
+SILVER_PALACE = re.compile(r"\b(?:silver[\s-]*palace|cinderella)\b", re.I)
 OTHERS = [
     (re.compile(r"\b(?:wuthering\s*waves|wuwa)\b", re.I), "Wuthering Waves"),
     (re.compile(r"\b(?:zenless\s*zone\s*zero|zenless|ZZZ)\b", re.I), "Zenless Zone Zero"),
@@ -89,7 +90,7 @@ def playlist_metadata(key):
             page = api_get(key, "playlists", **params)
             for item in page.get("items", []):
                 title = item.get("snippet", {}).get("title", "")
-                if WUWA.search(title) and not EXCLUDE.search(title):
+                if (WUWA.search(title) or SILVER_PALACE.search(title)) and not EXCLUDE.search(title):
                     found[item["id"]] = item
                     if item["id"] not in EXPLICIT:
                         EXPLICIT.append(item["id"])
@@ -194,6 +195,8 @@ def category(snippet):
     fields = (snippet.get("title", ""), " ".join(snippet.get("tags", [])),
               snippet.get("description", "")[:250])
     for words in fields:
+        if SILVER_PALACE.search(words):
+            return "silver", "Silver Palace"
         if WUWA.search(words):
             return "wuwa", "Wuthering Waves"
         if GENSHIN.search(words):
@@ -207,6 +210,8 @@ def category(snippet):
 
 
 def playlist_category(title):
+    if SILVER_PALACE.search(title):
+        return "silver"
     if WUWA.search(title):
         return "wuwa"
     if GENSHIN.search(title):
