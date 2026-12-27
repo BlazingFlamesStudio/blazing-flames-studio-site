@@ -12,7 +12,7 @@
   const AMV_TITLE = /(?:\bAMV\b|AMV\/GMV|AMVGMV)/i;
   const VALID_ID = /^[A-Za-z0-9_-]{11}$/;
   const BLOCK = /(?:\b(?:reaction|reacted|reacting|reacts|walkthrough|gameplay|unboxing|first trailer|livestream|account review|tutorial|guide|step by step analysis)\b|\bhow to (?:make|edit|create)\b)/i;
-  const WORLDS = ['genshin','hsr','wuwa','emblem','endfield','zzz','other'];
+  const WORLDS = ['genshin','hsr','wuwa','silver','emblem','endfield','zzz','other'];
   const GENERIC_ALIASES = new Set(['rover','blade','robin','sunday','sparkle','topaz','encore','lucy','lumi','ivy','jade','ice','wolf','amber','himeko','billy','albedo','sara']);
   const normalize = text => String(text || '').normalize('NFKD')
     .replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -23,6 +23,7 @@
   const worldFromExplicit = v => {
     const title=String(v.title||'');
     const game=String(v.game||'').toLowerCase();
+    if(v.category === 'silver' || game.includes('silver palace') || /\b(?:silver[\s-]*palace|cinderella)\b/i.test(title))return 'silver';
     if(v.category === 'wuwa')return 'wuwa';
     if(v.category === 'genshin')return 'genshin';
     if(v.category === 'hsr')return 'hsr';
@@ -39,6 +40,7 @@
     // A crossover can legitimately belong to more than one universe.
     const title=String(video.title||'');
     const worlds=[
+      ['silver',/\b(?:silver[\s-]*palace|cinderella)\b/i],
       ['endfield',/\b(?:arknights|endfield)\b/i],
       ['zzz',/\b(?:zenless\s*zone\s*zero|ZZZ)\b/i],
       ['emblem',/\b(?:fire\s*emblem|three\s*houses|three\s*hopes)\b/i],
