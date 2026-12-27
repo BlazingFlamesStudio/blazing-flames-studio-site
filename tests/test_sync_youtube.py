@@ -36,6 +36,24 @@ class TitleTests(unittest.TestCase):
                 self.assertFalse(sync.AMV_UPLOAD_TITLE.search(title))
 
 
+    def test_silver_palace_and_cinderella_classification(self):
+        for title in (
+            "SNOWMAN | A Silver Palace AMV/GMV",
+            "WHAT WAS I MADE FOR | A Cinderella AMV/GMV",
+        ):
+            with self.subTest(title=title):
+                self.assertEqual(
+                    sync.category({"title": title, "tags": [], "description": ""}),
+                    ("silver", "Silver Palace"),
+                )
+        self.assertEqual(sync.category({"title": "SILVER WOLF | HSR AMV", "tags": []}),
+                         ("hsr", "Honkai: Star Rail"))
+        self.assertEqual(sync.playlist_category("Silver Palace AMVs"), "silver")
+        self.assertEqual(sync.playlist_category("Cinderella AMV Collection"), "silver")
+        self.assertTrue(sync.GAME.search("Silver Palace"))
+        self.assertTrue(sync.GAME.search("Cinderella"))
+
+
 class UploadScanTests(unittest.TestCase):
     def test_paginates_and_deduplicates(self):
         def fake_api(key, route, **kw):
