@@ -128,7 +128,7 @@
   const QUESTIONS_KEY='bfs-mood-question-set-v1';
   const WORLD_NAMES={all:'Any universe',genshin:'Genshin Impact',hsr:'Honkai: Star Rail',
     wuwa:'Wuthering Waves',emblem:'Fire Emblem',endfield:'Arknights: Endfield',
-    zzz:'Zenless Zone Zero',other:'Other Worlds'};
+    zzz:'Zenless Zone Zero',silver:'Silver Palace',other:'Other Worlds'};
   const state={
     catalog:[],loaded:false,loading:null,questions:[],answers:[],step:0,
     world:'all',mood:null,secondary:null,selection:null,result:null,shared:false
