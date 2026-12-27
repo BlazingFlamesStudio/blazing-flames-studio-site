@@ -275,10 +275,12 @@
   if(container){
     render(fallback);
     document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{activeFilter=btn.dataset.filter;applyFilter();}));
-    document.querySelectorAll('[data-portal-collection="wuwa"]').forEach(portal=>{
+    document.querySelectorAll('[data-portal-collection]').forEach(portal=>{
       portal.addEventListener('click',event=>{
         if(activeFilter!=='all'){activeFilter='all';applyFilter();}
-        const target=document.getElementById('collection-wuwa');
+        const category=portal.dataset.portalCollection;
+        if(!['wuwa','silver'].includes(category))return;
+        const target=document.getElementById('collection-'+category);
         if(!target){
           event.preventDefault();
           document.getElementById('amvs')?.scrollIntoView({behavior:'smooth'});
