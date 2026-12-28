@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:54:02+00:00",
+  "updatedAt": "2026-12-28T09:52:36+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -1020,6 +1020,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "CjPEjBJf6xM",
+      "title": "FREE | A Silver Palace AMV/GMV",
+      "game": "Silver Palace",
+      "category": "silver",
+      "year": "2026",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-28T04:36:17Z"
+    },
     {
       "id": "6esFhvdfZ3s",
       "title": "YOU'RE BEAUTIFUL | A Silver Palace AMV/GMV",
