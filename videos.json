@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-29T09:40:56+00:00",
+  "updatedAt": "2026-12-30T09:24:21+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
+    {
+      "id": "PLE4xBuKHQhpM",
+      "title": "SILVER PALACE AMV/GMVs",
+      "description": "",
+      "category": "silver",
+      "videoIds": [
+        "rX3uVXKQT74",
+        "ve4ev79APQU",
+        "CjPEjBJf6xM",
+        "6esFhvdfZ3s",
+        "B3yRTYFzygU",
+        "J7Cyzv6ou78",
+        "JOOrXDoVUuU",
+        "BbYKw_PMV6U",
+        "7F6GTHu8UJQ",
+        "2YzckMPchBQ",
+        "muqDRNeqEEM"
+      ]
+    },
     {
       "id": "PLB7YV6u2VvCU",
       "title": "Wuthering Waves AMV/GMV",
@@ -1020,6 +1039,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "rX3uVXKQT74",
+      "title": "A THOUSAND YEARS | A Silver Palace AMV/GMV",
+      "game": "Silver Palace",
+      "category": "silver",
+      "year": "2026",
+      "tag": "From YouTube playlist",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-30T03:43:51Z"
+    },
     {
       "id": "ve4ev79APQU",
       "title": "BE KIND | A Silver Palace Palace AMV/GMV",

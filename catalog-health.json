@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-29T21:15:42+00:00",
-  "catalogUpdatedAt": "2026-12-29T09:40:56+00:00",
+  "checkedAt": "2026-12-30T09:24:21+00:00",
+  "catalogUpdatedAt": "2026-12-30T09:24:21+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
-  "playlistCount": 7,
-  "catalogVideos": 1102,
-  "amvTitleMatches": 740,
-  "channelAMVsVerified": 740,
-  "channelAMVsOutsidePlaylists": 338,
-  "channelAMVsPresentInUploadsFeed": 740,
+  "playlistCount": 8,
+  "catalogVideos": 1103,
+  "amvTitleMatches": 741,
+  "channelAMVsVerified": 741,
+  "channelAMVsOutsidePlaylists": 328,
+  "channelAMVsPresentInUploadsFeed": 741,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "ve4ev79APQU",
-    "title": "BE KIND | A Silver Palace Palace AMV/GMV",
-    "publishedAt": "2026-12-29T04:45:36Z"
+    "id": "rX3uVXKQT74",
+    "title": "A THOUSAND YEARS | A Silver Palace AMV/GMV",
+    "publishedAt": "2026-12-30T03:43:51Z"
   }
 }
