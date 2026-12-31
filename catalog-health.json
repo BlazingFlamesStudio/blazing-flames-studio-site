@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-30T20:47:57+00:00",
-  "catalogUpdatedAt": "2026-12-30T09:24:21+00:00",
+  "checkedAt": "2026-12-31T09:30:17+00:00",
+  "catalogUpdatedAt": "2026-12-31T09:30:17+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 8,
-  "catalogVideos": 1103,
-  "amvTitleMatches": 741,
-  "channelAMVsVerified": 741,
+  "catalogVideos": 1104,
+  "amvTitleMatches": 742,
+  "channelAMVsVerified": 742,
   "channelAMVsOutsidePlaylists": 328,
-  "channelAMVsPresentInUploadsFeed": 741,
+  "channelAMVsPresentInUploadsFeed": 742,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "rX3uVXKQT74",
-    "title": "A THOUSAND YEARS | A Silver Palace AMV/GMV",
-    "publishedAt": "2026-12-30T03:43:51Z"
+    "id": "NPMFUYob7cs",
+    "title": "SUMMERTIME SADNESS | A Silver Palace AMV/GMV",
+    "publishedAt": "2026-12-31T03:04:55Z"
   }
 }

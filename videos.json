@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:24:21+00:00",
+  "updatedAt": "2026-12-31T09:30:17+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -8,6 +8,7 @@
       "description": "",
       "category": "silver",
       "videoIds": [
+        "NPMFUYob7cs",
         "rX3uVXKQT74",
         "ve4ev79APQU",
         "CjPEjBJf6xM",
@@ -1039,6 +1040,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "NPMFUYob7cs",
+      "title": "SUMMERTIME SADNESS | A Silver Palace AMV/GMV",
+      "game": "Silver Palace",
+      "category": "silver",
+      "year": "2026",
+      "tag": "From YouTube playlist",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2026-12-31T03:04:55Z"
+    },
     {
       "id": "rX3uVXKQT74",
       "title": "A THOUSAND YEARS | A Silver Palace AMV/GMV",
