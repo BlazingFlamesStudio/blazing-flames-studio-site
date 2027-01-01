@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-31T20:56:45+00:00",
-  "catalogUpdatedAt": "2026-12-31T09:30:17+00:00",
+  "checkedAt": "2027-01-01T09:50:46+00:00",
+  "catalogUpdatedAt": "2027-01-01T09:50:46+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 8,
-  "catalogVideos": 1104,
-  "amvTitleMatches": 742,
-  "channelAMVsVerified": 742,
-  "channelAMVsOutsidePlaylists": 328,
-  "channelAMVsPresentInUploadsFeed": 742,
+  "catalogVideos": 1105,
+  "amvTitleMatches": 743,
+  "channelAMVsVerified": 743,
+  "channelAMVsOutsidePlaylists": 329,
+  "channelAMVsPresentInUploadsFeed": 743,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "NPMFUYob7cs",
-    "title": "SUMMERTIME SADNESS | A Silver Palace AMV/GMV",
-    "publishedAt": "2026-12-31T03:04:55Z"
+    "id": "58AK3oEv0fM",
+    "title": "ANOTHER LOVE | A Silver Palace AMV/GMV",
+    "publishedAt": "2027-01-01T04:15:01Z"
   }
 }

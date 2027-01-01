@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:30:17+00:00",
+  "updatedAt": "2027-01-01T09:50:46+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -1040,6 +1040,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "58AK3oEv0fM",
+      "title": "ANOTHER LOVE | A Silver Palace AMV/GMV",
+      "game": "Silver Palace",
+      "category": "silver",
+      "year": "2027",
+      "tag": "From channel uploads",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2027-01-01T04:15:01Z"
+    },
     {
       "id": "NPMFUYob7cs",
       "title": "SUMMERTIME SADNESS | A Silver Palace AMV/GMV",
