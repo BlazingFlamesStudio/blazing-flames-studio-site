@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checkedAt": "2027-01-01T21:21:51+00:00",
-  "catalogUpdatedAt": "2027-01-01T09:50:46+00:00",
+  "checkedAt": "2027-01-02T09:13:34+00:00",
+  "catalogUpdatedAt": "2027-01-02T09:13:34+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "channel": "@BlazingFlamesStudio",
   "playlistCount": 8,
-  "catalogVideos": 1105,
-  "amvTitleMatches": 743,
-  "channelAMVsVerified": 743,
+  "catalogVideos": 1106,
+  "amvTitleMatches": 744,
+  "channelAMVsVerified": 744,
   "channelAMVsOutsidePlaylists": 329,
-  "channelAMVsPresentInUploadsFeed": 743,
+  "channelAMVsPresentInUploadsFeed": 744,
   "historicAMVsRevalidated": 0,
   "latestChannelAMV": {
-    "id": "58AK3oEv0fM",
-    "title": "ANOTHER LOVE | A Silver Palace AMV/GMV",
-    "publishedAt": "2027-01-01T04:15:01Z"
+    "id": "oFxCI2wWFsE",
+    "title": "MONTAGEM PEGADORA | A Silver Palace AMV/GMV",
+    "publishedAt": "2027-01-02T01:55:13Z"
   }
 }

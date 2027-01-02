@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:50:46+00:00",
+  "updatedAt": "2027-01-02T09:13:34+00:00",
   "source": "youtube-playlists-and-channel-amvs",
   "playlists": [
     {
@@ -8,6 +8,7 @@
       "description": "",
       "category": "silver",
       "videoIds": [
+        "oFxCI2wWFsE",
         "NPMFUYob7cs",
         "rX3uVXKQT74",
         "ve4ev79APQU",
@@ -1040,6 +1041,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "oFxCI2wWFsE",
+      "title": "MONTAGEM PEGADORA | A Silver Palace AMV/GMV",
+      "game": "Silver Palace",
+      "category": "silver",
+      "year": "2027",
+      "tag": "From YouTube playlist",
+      "channelOwned": true,
+      "featured": false,
+      "publishedAt": "2027-01-02T01:55:13Z"
+    },
     {
       "id": "58AK3oEv0fM",
       "title": "ANOTHER LOVE | A Silver Palace AMV/GMV",
